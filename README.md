@@ -25,7 +25,7 @@ We use [SemVer](http://semver.org/) for versioning. For the versions available, 
 
 * **Sohan Bhat** - *Entire Project* https://github.com/sohan-bhat
 
-See also the list of [contributors](https://github.com/sohan-bhat/CareerAI/graphs/contributors) who participated in this project.
+See also the list of [contributors](https://github.com/sohan-bhat/careerai/graphs/contributors) who participated in this project.
 
 ## License
 
