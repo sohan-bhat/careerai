@@ -1,6 +1,6 @@
 import React from 'react';
 import RequestAndResponse from './reqAndRes';
-import '../../App.css'
+import './App.css'
 
 const Home = () => {
     return(

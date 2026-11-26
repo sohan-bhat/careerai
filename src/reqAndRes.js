@@ -1,5 +1,5 @@
 import React, { Component } from 'react';
-import { getGroqChatCompletion } from '../../Tools/aiTools';
+import { getGroqChatCompletion } from './aiTools';
 import ReactMarkdown from 'react-markdown'
 
 class RequestAndResponse extends Component {

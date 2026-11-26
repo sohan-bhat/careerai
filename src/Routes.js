@@ -1,5 +1,5 @@
 import React, { Component } from 'react';
-import HomePage from './Pages/Home/HomePage';
+import HomePage from './HomePage';
 import { BrowserRouter as Router, Route, Routes as Switch } from 'react-router-dom';
 // import ReactGA from 'react-ga4'
 // ReactGA.initialize('G-YTJ4RF70GN')
